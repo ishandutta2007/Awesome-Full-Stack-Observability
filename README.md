@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Dynatrace End-to-End Observability](https://dynatrace.com)**  
-
-  AI-powered full-stack observability platform uniting OneAgent automatic discovery, Smartscape topology mapping, Davis causal AI root-cause analysis, APM, infrastructure, and security monitoring.
-
-
-
-- **[Datadog](https://datadoghq.com)**  
-
-  Cloud-scale monitoring and security platform integrating infrastructure metrics, APM distributed tracing, log management, Real User Monitoring (RUM), synthetic tests, and Watchdog AI anomaly detection.
-
-
-
-- **[New Relic](https://newrelic.com)**  
-
-  All-in-one observability platform ingesting metrics, events, logs, and traces (MELT) with NRQL querying, full-stack APM, browser/mobile monitoring, and usage-based pricing.
-
-
-
-- **[Grafana Cloud](https://grafana.com)**  
-
-  Managed composable observability stack built around Grafana, Mimir (Prometheus metrics), Loki (logs), Tempo (traces), Pyroscope (continuous profiling), and k6 load testing.
-
-
-
-- **[Splunk Observability Cloud (Cisco)](https://splunk.com)**  
-
-  Real-time, no-sample enterprise observability suite combining Infrastructure Monitoring, APM, RUM, Synthetic Monitoring, and Splunk Log Observer for cloud-native environments.
-
-
-
-- **[Elastic Observability (Elastic Cloud)](https://elastic.co)**  
-
-  Unified search-powered observability platform built on Elasticsearch uniting logs, metrics, OpenTelemetry APM traces, eBPF profiling, and AI Assistant root-cause diagnostics.
-
-
-
-- **[Chronosphere](https://chronosphere.io)**  
-
-  Cloud-native observability platform engineered for high-cardinality Kubernetes and microservice environments featuring a Control Plane that shapes, aggregates, and reduces telemetry volume and cost.
-
-
-
-- **[Honeycomb](https://honeycomb.io)**  
-
-  High-cardinality event and distributed-tracing observability platform empowering engineering teams to debug complex production systems via BubbleUp anomaly detection and wide structured events.
-
-
-
-- **[Sumo Logic](https://sumologic.com)**  
-
-  Cloud-native log analytics, SaaS observability, and Cloud SIEM platform delivering real-time log intelligence, OpenTelemetry tracing, and infrastructure monitoring.
-
-
-
-- **[Cisco AppDynamics](https://appdynamics.com)**  
-
-  Enterprise Application Performance Monitoring (APM) and business-transaction observability platform connecting application code execution directly to real-time business KPIs.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Splunk Observability Cloud (Cisco)](https://splunk.com)** | Real-time, no-sample enterprise observability suite combining Infrastructure Monitoring, APM, RUM, Synthetic Monitoring, and Splunk Log Observer for cloud-native environments. | **$15/host/month** (Infrastructure Monitoring); **$60/host/month** (App & Infrastructure); **$75/host/month** (End-to-End Full-Stack). | **Free Edition:** Up to **15 hosts** with core infrastructure monitoring features (no credit card required). | **~$63.3B** FY26 revenue (parent Cisco; acquired Splunk for $28B in 2024) |
+| **[Cisco AppDynamics](https://appdynamics.com)** | Enterprise Application Performance Monitoring (APM) and business-transaction observability platform connecting application code execution directly to real-time business KPIs. | **$6/vCPU/month** (Infrastructure Edition); **$33/host/month** (Premium APM); **$50/host/month** (Enterprise). | **15-day free trial** (up to 5 applications, 24-hour rolling retention); downgrades to **AppDynamics Lite** (1 agent per language stack). | **~$63.3B** FY26 revenue (parent Cisco; acquired AppDynamics for $3.7B in 2017) |
+| **[Datadog](https://datadoghq.com)** | Cloud-scale monitoring and security platform integrating infrastructure metrics, APM distributed tracing, log management, Real User Monitoring (RUM), synthetic tests, and Watchdog AI anomaly detection. | **$15/host/month** (Infrastructure Pro, billed annually; $18/month on-demand); **$23/host/month** (Enterprise). | **Free Forever Tier:** Up to **5 hosts** with **1-day** metric retention (excludes APM, full log management, and security add-ons). | **~$70B** market cap / **~$4.28B** TTM revenue |
+| **[Dynatrace End-to-End Observability](https://dynatrace.com)** | AI-powered full-stack observability platform uniting OneAgent automatic discovery, Smartscape topology mapping, Davis causal AI root-cause analysis, APM, infrastructure, and security monitoring. | **$7/host/month** (Foundation & Discovery, $0.01/hr); **$29/host/month** (Infrastructure); **$58/month per 8 GiB host** (Full-Stack). | **15-day free trial** of full platform capabilities (no permanent free tier; requires annual DPS commitment after trial). | **~$13B–$15B** market cap / **~$2.18B** TTM revenue |
+| **[Grafana Cloud](https://grafana.com)** | Managed composable observability stack built around Grafana, Mimir (Prometheus metrics), Loki (logs), Tempo (traces), Pyroscope (continuous profiling), and k6 load testing. | **$19/month** platform fee (Pro Plan) + pay-as-you-go usage; Enterprise starts at **$25,000/year**. | **Free Forever Tier:** **10,000** active metric series, **50 GB** logs, **50 GB** traces, **50 GB** profiles (14-day retention), **3** users, **500** k6 VUh/month. | **$9B** valuation / **$400M–$600M+** ARR |
+| **[Elastic Observability (Elastic Cloud)](https://elastic.co)** | Unified search-powered observability platform built on Elasticsearch uniting logs, metrics, OpenTelemetry APM traces, eBPF profiling, and AI Assistant root-cause diagnostics. | **$99/month** (Hosted Standard, ~120 GB storage); **$114/month** (Gold); **$0.07–$0.09/GB** ingested (Serverless). | **14-day free trial** on Elastic Cloud & Serverless (capped resource size, Search Power, and LLM token limits; 30 days for self-managed). | **~$8.2B–$8.5B** market cap / **~$1.65B+** TTM revenue |
+| **[New Relic](https://newrelic.com)** | All-in-one observability platform ingesting metrics, events, logs, and traces (MELT) with NRQL querying, full-stack APM, browser/mobile monitoring, and usage-based pricing. | **$0.40/GB** ingested beyond free tier ($0.60/GB for Data Plus); **$49/month** Core user; **$99–$349+/month** Full-Platform user. | **Free Forever Tier:** **100 GB/month** data ingest (pauses when hit), **1** full-platform user, and **unlimited** basic users. | **$6.5B** acquisition valuation / **~$968M** TTM revenue |
+| **[Chronosphere](https://chronosphere.io)** | Cloud-native observability platform engineered for high-cardinality Kubernetes and microservice environments featuring a Control Plane that shapes, aggregates, and reduces telemetry volume and cost. | **~$180,000/year** baseline enterprise commitment (AWS Marketplace / custom contract based on retained data). | **2–3 week production POC pilot** (no self-serve free tier; capacity governed by contractual ingestion caps and retention pools). | **$3.35B** acquisition valuation (Palo Alto Networks, 2026) / **~$160M** ARR |
+| **[Sumo Logic](https://sumologic.com)** | Cloud-native log analytics, SaaS observability, and Cloud SIEM platform delivering real-time log intelligence, OpenTelemetry tracing, and infrastructure monitoring. | **~$2,988/year** entry-level credit pack (Essentials); Cloud Flex starts at **~$3.14/TB** scanned. | **Free Tier:** **~1 GB/day** logs (approx. 20 credits/day), **7-day** retention, and maximum **3 users**. | **$1.7B** acquisition valuation (Francisco Partners, 2023) / **~$242M** LTM revenue |
+| **[Honeycomb](https://honeycomb.io)** | High-cardinality event and distributed-tracing observability platform empowering engineering teams to debug complex production systems via BubbleUp anomaly detection and wide structured events. | **$150/month** (Pro Plan, includes 50M events/month, 250M time-series data points, 100 triggers, 2 SLOs). | **Free Forever Tier:** **20 million events/month**, **100 million** time-series data points, **2** triggers, **2,000 EPS** rate limit, unlimited seats. | **$480M** valuation (Series C) / **~$27M–$43M+** ARR |
 
 
 
