@@ -59,7 +59,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars_Count (descending):*
+*Sorted by GitHub_Stars_Count (descending):*
 
 - **[Uptime Kuma (`louislam/uptime-kuma`)](https://github.com/louislam/uptime-kuma)** [![GitHub_Stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
   Self-hosted synthetic uptime monitoring, status-page, and automated health-check engine supporting HTTP(S), TCP, DNS, Ping, Docker, and 90+ alert channels.
